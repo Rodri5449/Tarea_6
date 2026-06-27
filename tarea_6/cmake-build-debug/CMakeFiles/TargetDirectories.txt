@@ -1,0 +1,3 @@
+C:/Escritorio PC Rodri/UTEC/quinto ciclo/tarea_6/cmake-build-debug/CMakeFiles/tarea_6.dir
+C:/Escritorio PC Rodri/UTEC/quinto ciclo/tarea_6/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Escritorio PC Rodri/UTEC/quinto ciclo/tarea_6/cmake-build-debug/CMakeFiles/rebuild_cache.dir
